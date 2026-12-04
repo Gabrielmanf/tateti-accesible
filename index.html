@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tatetí Accesible</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<main>
+
+<h1>Tatetí Accesible</h1>
+
+<p>Usá Tab para moverte, Flechas para moverte en el tablero, Enter o Espacio para marcar.</p>
+
+<div id="selector-modo" role="group" aria-label="Elegir modo de juego">
+
+<p id="texto-modo">Modo actual: Dos jugadores en el mismo teclado</p>
+
+<button id="modo-2p" aria-pressed="true">Dos jugadores</button>
+<button id="modo-cpu" aria-pressed="false">Contra la computadora</button>
+
+</div>
+
+<p id="estado" aria-live="polite">Turno de X. Partida nueva.</p>
+
+<div role="grid" aria-label="Tablero de tatetí, 3 por 3">
+
+<div role="row">
+
+<button role="gridcell" tabindex="0" aria-label="Fila 1, columna 1, vacía"></button>
+<button role="gridcell" tabindex="-1" aria-label="Fila 1, columna 2, vacía"></button>
+<button role="gridcell" tabindex="-1" aria-label="Fila 1, columna 3, vacía"></button>
+
+</div>
+
+<div role="row">
+
+<button role="gridcell" tabindex="-1" aria-label="Fila 2, columna 1, vacía"></button>
+<button role="gridcell" tabindex="-1" aria-label="Fila 2, columna 2, vacía"></button>
+<button role="gridcell" tabindex="-1" aria-label="Fila 2, columna 3, vacía"></button>
+
+</div>
+
+<div role="row">
+
+<button role="gridcell" tabindex="-1" aria-label="Fila 3, columna 1, vacía"></button>
+<button role="gridcell" tabindex="-1" aria-label="Fila 3, columna 2, vacía"></button>
+<button role="gridcell" tabindex="-1" aria-label="Fila 3, columna 3, vacía"></button>
+
+</div>
+
+</div>
+
+<button id="reiniciar">Reiniciar partida</button>
+
+</main>
+
+<script src="js/game.js"></script>
+
+</body>
+
+</html>
+
+
+
